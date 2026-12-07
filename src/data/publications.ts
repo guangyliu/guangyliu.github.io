@@ -44,6 +44,18 @@ export const publications: Publication[] = [
     ]
   },
   {
+    title: "Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study",
+    authors: "Haoran Ding, Wen Yang, Tianyu Liu, Dong An, Yoshihiko Nakamura, Guangyi Liu, Anqing Duan",
+    venue: "Preprint, 2026",
+    tldr: "Hiding parts of the camera images while training a world-action model makes the policy robust to new backgrounds, lighting and distractors. Structured occlusion on every view lifts real-robot success under four visual shifts from 15.3% to 68.0%.",
+    image: "/pubs/seeless.jpg",
+    video: "/pubs/seeless.mp4",
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2611.41666" },
+      { label: "website", url: "https://mrdinghr.github.io/see-less-act-better/" }
+    ]
+  },
+  {
     title: "Simulator-as-Proxy World Model for Robot Manipulation",
     authors: "Tingting Liao, Mingjia Huo, Hao Li, Zhengzhong Liu, Eric P. Xing, Guangyi Liu",
     venue: "Preprint, 2026",
