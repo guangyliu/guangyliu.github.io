@@ -28,7 +28,7 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
-    title: "PAN 2: A Foundation World Model for Physical Intelligence",
+    title: "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
     featured: true,
     authors: "PAN Team",
     venue: "Institute of Foundation Models, MBZUAI, 2026",
@@ -36,6 +36,7 @@ export const publications: Publication[] = [
     image: "/pubs/pan2.jpg",
     video: "/pubs/pan2.mp4",
     links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2611.38268" },
       { label: "blog", url: "https://ifm.ai/blog/pan2/" },
       { label: "website", url: "https://ifm.ai/pan/" },
       { label: "code", url: "https://github.com/ifm-ai/PAN2" },

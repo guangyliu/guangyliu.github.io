@@ -8,15 +8,6 @@ const LINK = "text-emerald-600 hover:text-violet-600 underline decoration-emeral
 
 const groups = [
   {
-    name: 'IFM',
-    url: 'https://ifm.ai/',
-    intro: <>Full-time roles with our team at IFM (Institute of Foundation Models).</>,
-    positions: [
-      { title: 'Machine Learning Engineer', body: 'Full-time position.', url: 'https://jobs.lever.co/ifm-us/7ac9e2ae-7ad2-439f-ba8f-7934a00af1ad' },
-      { title: 'Research Scientist', body: 'Full-time position.', url: 'https://jobs.lever.co/ifm-us/2c2f5a7a-79f6-40ff-9274-638a047602c5' },
-    ],
-  },
-  {
     name: 'MBZUAI',
     url: 'https://mbzuai.ac.ae/',
     intro: <>PhD, postdoc and visiting student positions at MBZUAI with{" "}
