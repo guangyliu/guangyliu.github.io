@@ -180,14 +180,12 @@ export default function HomePage() {
         </div>
         <img className="bio-avatar" src={asset('/avatar.jpg')} alt="Guangyi Liu" />
         <div className="hiring">
-          <p>🚀 <strong>We're hiring!</strong> Based in <strong>Abu Dhabi, UAE</strong>, working on world modeling:</p>
-          <ul>
-            <li>
-              <strong>MBZUAI</strong> — <strong>PhD, postdoc and visiting student positions</strong> with{" "}
-              <a href="https://www.cs.cmu.edu/~epxing/" target="_blank" rel="noopener noreferrer" className="text-emerald-600 hover:text-violet-600 underline decoration-emerald-400 decoration-2 underline-offset-2 hover:decoration-violet-400 transition-all">Prof. Eric Xing</a>, with whom we work closely.
-            </li>
-          </ul>
-          <p>Interested? Please <a href="/join" className="text-emerald-600 hover:text-violet-600 underline decoration-emerald-400 decoration-2 underline-offset-2 hover:decoration-violet-400 transition-all">apply here</a>.</p>
+          <p>
+            We work closely with{" "}
+            <a href="https://www.cs.cmu.edu/~epxing/" target="_blank" rel="noopener noreferrer" className="text-emerald-600 hover:text-violet-600 underline decoration-emerald-400 decoration-2 underline-offset-2 hover:decoration-violet-400 transition-all">Prof. Eric Xing</a>{" "}
+            at <strong>MBZUAI</strong>, which has openings for <strong>PhD, postdoc and visiting student</strong> positions.
+            Interested? Please <a href="/join" className="text-emerald-600 hover:text-violet-600 underline decoration-emerald-400 decoration-2 underline-offset-2 hover:decoration-violet-400 transition-all">apply here</a>.
+          </p>
         </div>
       </section>
 
