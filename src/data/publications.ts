@@ -44,6 +44,45 @@ export const publications: Publication[] = [
     ]
   },
   {
+    title: "NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing",
+    authors: "Yanan Wang*, Tianyi Wang*, Shengcai Liao, Guangyi Liu, Khaled Shuaib, Xiaodan Liang",
+    venue: "Preprint, 2026",
+    tldr: "Face-forgery detectors look for the seam left when a generated face is pasted back into a real frame. Editors like VACE and UniVideo regenerate the whole frame and leave none. NoSeam edits the same real clips both ways and scores 29 detectors: the four strongest drop from 67.2% to 21.9% recall on whole-frame head swaps.",
+    image: "/pubs/noseam.jpg",
+    video: "/pubs/noseam.mp4",
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2612.22751" },
+      { label: "website", url: "https://yanan-wang-cs.github.io/NoSeam/" },
+      { label: "code", url: "https://github.com/Yanan-Wang-cs/NoSeam" },
+      { label: "dataset", url: "https://huggingface.co/datasets/yananwang-MBZUAI/NoSeam" }
+    ]
+  },
+  {
+    title: "MemCWM: Memory for Revisits in Code World Models",
+    authors: "Duy Le Dinh Anh, Tingting Liao, Dequan Yang, Xuezhi Liang, Guangyi Liu",
+    venue: "Preprint, 2026",
+    tldr: "A code world model already knows the depth of every pixel. MemCWM uses it to read back what the renderer drew before, so places look the same when the camera returns, even minutes later. No added attention tokens or trainable module; consistency LPIPS drops from .542 to .474 at 8% extra cost.",
+    image: "/pubs/memcwm.jpg",
+    video: "/pubs/memcwm.mp4",
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2612.06486" },
+      { label: "website", url: "https://leduy99.github.io/MemCWM/" },
+      { label: "code", url: "https://github.com/leduy99/MemCWM" }
+    ]
+  },
+  {
+    title: "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+    authors: "Qin Wang, Afsoun Owji, Hang Yin, Guangyi Liu",
+    venue: "NeurIPS 2026 Workshop on Transitioning from Pre-Training to Post-Training",
+    tldr: "Over 82% of turns in real coding-agent trajectories carry no reasoning. A writer sees the context and the kind of the next action, not its arguments, and the rationale under which a frozen student best predicts the true action is kept. We release Trajector-SWE-20K, 20,000 consented, redacted sessions.",
+    image: "/pubs/awr.jpg",
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2612.02919" },
+      { label: "code", url: "https://github.com/PublicAI01/action-grounded-reasoning" },
+      { label: "dataset", url: "https://huggingface.co/datasets/publicai-dev/Trajector-SWE-20K" }
+    ]
+  },
+  {
     title: "Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study",
     authors: "Haoran Ding, Wen Yang, Tianyu Liu, Dong An, Yoshihiko Nakamura, Guangyi Liu, Anqing Duan",
     venue: "Preprint, 2026",
