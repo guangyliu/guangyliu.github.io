@@ -150,7 +150,7 @@ export const publications: Publication[] = [
   {
     title: "Memorizon: Training World Models Beyond Their Context Window",
     authors: "Tingting Liao, Xuezhi Liang, Hao Li, Guangyi Liu",
-    venue: "Preprint, 2026",
+    venue: "ICLR 2027",
     tldr: "Trains world models on minutes-long spans that contain both visits to a place, while each chunk attends only to a small bank of retrieved frames — so revisited places stay consistent at bounded cost.",
     image: "/pubs/memorizon.jpg",
     video: "/pubs/memorizon.mp4",
@@ -164,7 +164,7 @@ export const publications: Publication[] = [
   {
     title: "LOCI: Spatial Linear Memory for Streaming World Models",
     authors: "Ji Xia, Tingting Liao, Xuezhi Liang, Hao Li, Guangyi Liu",
-    venue: "Preprint, 2026",
+    venue: "ICLR 2027",
     tldr: "A hybrid spatial memory for video world models — camera-conditioned recurrent linear memory plus a cache of past observations — that reproduces revisited places more faithfully and streams long videos at constant memory.",
     image: "/pubs/loci.jpg",
     video: "/pubs/loci.mp4",
@@ -191,7 +191,7 @@ export const publications: Publication[] = [
   {
     title: "Mind the RefGAP: Correcting Reference Attention in Diffusion-Based Visual Editing",
     authors: "Yanan Wang, Shengcai Liao, Guangyi Liu, Xiaodan Liang",
-    venue: "Preprint, 2026",
+    venue: "ICLR 2027",
     tldr: "Diffusion editors give the reference image surprisingly little attention; RefGAP is a training-free correction of reference attention that improves reference fidelity across seven image/video editors.",
     image: "/pubs/refgap.jpg",
     video: "/pubs/refgap.mp4",
